@@ -141,7 +141,6 @@ requests-ntlm==1.1.0
 resolvelib==1.0.1
 rich==13.7.1
 SciPy==1.11.4
-selinux @ file:///build/libselinux-IVxPh3/libselinux-3.5/src
 service-identity==26.1.0
 setuptools==68.1.2
 shapely==2.2.0
