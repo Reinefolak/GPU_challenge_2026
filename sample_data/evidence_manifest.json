@@ -1,0 +1,32 @@
+[
+  {
+    "file_name": "recu_01_valide_normal.png",
+    "related_tx_id": "TXN-2026-00392",
+    "expected_match_status": "MATCHED",
+    "description": "Justificatif conforme en tout point à la transaction normale enregistrée."
+  },
+  {
+    "file_name": "recu_02_valide_smurfing.png",
+    "related_tx_id": "TXN-2026-00471",
+    "expected_match_status": "MATCHED",
+    "description": "Reçu formellement authentique pour un transfert de 1 850 000 XOF, correspondant à la transaction, mais impliqué dans un fractionnement."
+  },
+  {
+    "file_name": "recu_03_incoherent_montant.png",
+    "related_tx_id": "TXN-2026-00472",
+    "expected_match_status": "AMOUNT_MISMATCH",
+    "description": "Reçu falsifié affichant 190 000 XOF alors que le système bancaire a débité 1 920 000 XOF (altération d'un zéro)."
+  },
+  {
+    "file_name": "recu_04_incoherent_destinataire.png",
+    "related_tx_id": "TXN-2026-00476",
+    "expected_match_status": "RECIPIENT_MISMATCH",
+    "description": "Justificatif maquillé au nom d'un commerce légitime alors que les fonds ont été dirigés vers le compte mule."
+  },
+  {
+    "file_name": "recu_05_incoherent_reference_inconnue.png",
+    "related_tx_id": "TXN-2026-99999-FAUX",
+    "expected_match_status": "TX_NOT_FOUND",
+    "description": "Justificatif entièrement forgé: aucune transaction correspondante n'existe dans le grand livre."
+  }
+]

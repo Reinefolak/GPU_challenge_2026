@@ -1,0 +1,21 @@
+{
+  "title": "Dossier de Démonstration : Circuit Multi-Comptes & Écart Documentaire",
+  "scenario_type": "SYNTHETIC_SIMULATION",
+  "description": "Simulation synthétique : Collecte de 3M XOF depuis A, B, C vers D, suivie d'une redistribution vers E (1.8M) et F (1.2M), avec justificatif altéré affichant 1.5M XOF (écart 300 000 XOF).",
+  "accounts": [
+    "ACC-SN-A01",
+    "ACC-SN-B02",
+    "ACC-SN-C03",
+    "ACC-BJ-D04",
+    "ACC-BJ-E05",
+    "ACC-BJ-F06"
+  ],
+  "transactions_file": "scenario_circuit_transactions.csv",
+  "evidence_file": "recu_demo_ecart_300k.png",
+  "expected_discrepancy": {
+    "transaction_ref": "TXN-DEMO-005",
+    "extracted_amount": 1500000.0,
+    "recorded_amount": 1200000.0,
+    "difference": 300000.0
+  }
+}

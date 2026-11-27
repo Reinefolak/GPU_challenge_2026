@@ -1,0 +1,6 @@
+transaction_id,transaction_ref,sender_account,receiver_account,amount,currency,timestamp,channel,fee,status,is_anomaly,anomaly_type,anomaly_description
+TXN-LIVE-101,TXN-LIVE-101,ACC-CI-SENDER-01,ACC-BJ-RELAY-99,2500000.0,XOF,2026-03-15 10:10:00,MOBILE_MONEY,12500.0,COMPLETED,1,FAN_IN_SOURCE,Fractionnement amont transfrontalier (Côte d'Ivoire -> Bénin)
+TXN-LIVE-102,TXN-LIVE-102,ACC-TG-SENDER-02,ACC-BJ-RELAY-99,1800000.0,XOF,2026-03-15 10:25:00,INSTANT_TRANSFER,9000.0,COMPLETED,1,FAN_IN_SOURCE,Collecte rapide vers compte relais (Togo -> Bénin)
+TXN-LIVE-103,TXN-LIVE-103,ACC-SN-SENDER-03,ACC-BJ-RELAY-99,3200000.0,XOF,2026-03-15 10:40:00,MOBILE_MONEY,16000.0,COMPLETED,1,FAN_IN_SOURCE,Collecte multi-origine rapide (Sénégal -> Bénin)
+TXN-LIVE-104,TXN-LIVE-104,ACC-BJ-RELAY-99,ACC-BJ-EXIT-01,4500000.0,XOF,2026-03-15 11:05:00,AGENT_CASH_OUT,22500.0,COMPLETED,1,RAPID_DRAIN_PASS_THROUGH,Vidage rapide post-collecte vers compte de sortie / Agent Cash-Out
+TXN-LIVE-105,TXN-LIVE-105,ACC-BJ-RELAY-99,ACC-BJ-EXIT-02,2950000.0,XOF,2026-03-15 11:15:00,MOBILE_MONEY,14750.0,COMPLETED,1,RAPID_DRAIN_PASS_THROUGH,Vidage du solde résiduel vers second compte bénéficiaire

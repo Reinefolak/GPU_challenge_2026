@@ -1,0 +1,6 @@
+transaction_id,transaction_ref,sender_account,receiver_account,amount,currency,timestamp,channel,fee,status,is_anomaly,anomaly_type,anomaly_description
+TXN-DEMO-001,TXN-DEMO-001,ACC-SN-A01,ACC-BJ-D04,1000000.0,XOF,2026-03-10 09:15:00,MOBILE_MONEY,5000.0,COMPLETED,1,FAN_IN_SOURCE,Fractionnement amont vers compte intermédiaire collecteur D
+TXN-DEMO-002,TXN-DEMO-002,ACC-SN-B02,ACC-BJ-D04,1000000.0,XOF,2026-03-10 09:22:00,MOBILE_MONEY,5000.0,COMPLETED,1,FAN_IN_SOURCE,Fractionnement amont vers compte intermédiaire collecteur D
+TXN-DEMO-003,TXN-DEMO-003,ACC-SN-C03,ACC-BJ-D04,1000000.0,XOF,2026-03-10 09:30:00,MOBILE_MONEY,5000.0,COMPLETED,1,FAN_IN_SOURCE,Fractionnement amont vers compte intermédiaire collecteur D
+TXN-DEMO-004,TXN-DEMO-004,ACC-BJ-D04,ACC-BJ-E05,1800000.0,XOF,2026-03-10 09:45:00,MOBILE_MONEY,9000.0,COMPLETED,1,RAPID_DRAIN_PASS_THROUGH,Redistribution rapide post-collecte vers bénéficiaire E
+TXN-DEMO-005,TXN-DEMO-005,ACC-BJ-D04,ACC-BJ-F06,1200000.0,XOF,2026-03-10 09:50:00,MOBILE_MONEY,6000.0,COMPLETED,1,RAPID_DRAIN_PASS_THROUGH,Redistribution rapide post-collecte vers bénéficiaire F (Justificatif discordant de 300 000 XOF)

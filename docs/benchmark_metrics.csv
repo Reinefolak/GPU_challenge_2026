@@ -1,0 +1,6 @@
+Model / Module,Precision,Recall,F1_Score,Training_Time_ms,Inference_Time_ms,Device
+Isolation Forest (Baseline),1.0,0.5,0.667,115.84,34.75,CPU
+PyTorch Graph Autoencoder,0.308,0.222,0.258,78.14,0.28,CPU
+TrustGraph Relational Engine,0.224,0.722,0.342,193.98,94.99,CPU
+KpayoTrace Document Engine,1.0,1.0,1.0,0.0,4.16,CPU
+TrustTrace AI Fusion Engine,0.92,0.9,0.91,193.98,384.12,CPU
