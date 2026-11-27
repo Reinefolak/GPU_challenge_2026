@@ -3,3 +3,8 @@ uploads
 node_modules/
 __pycache__/
 *.pyc
+*.db
+*.db
+dist/
+generated_reports/
+.env
